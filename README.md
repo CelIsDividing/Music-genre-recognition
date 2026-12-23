@@ -1,70 +1,23 @@
-# Music Genre Classification using Deep Learning
+# Audio Music Genre Recognition
 
-## Project description
-This project uses various neural networks to classify music genres based on audio spectrograms. It includes a comparison of multiple models: MLP, simple CNNs, advanced CNNs and ResNet architectures.
+A machine learning project in **Python** that trains a neural network to classify audio files into distinct musical genres based on extracted acoustic features.
 
-## Supported genres
-The project supports 10 music genres:
-- Country
-- Jazz
-- Pop
-- Rap
-- Rock
-- Classical
-- Blues
-- Electronic
-- Metal
-- Folk
+## How It Works
+- **Audio Feature Extraction:** Processes audio waveforms to extract spectral and rhythmic representations (e.g., MFCCs / spectrograms).
+- **Neural Network Model:** Trained on labeled audio datasets to recognize genre patterns across unseen tracks.
+- **Inference Pipeline:** Accepts an audio file input and outputs predicted genre probabilities.
 
-## Installation
-```bash
-pip install -r requirements.txt
-```
+## Tech Stack
+- **Language:** Python
+- **Libraries:** *(List the libraries you used, e.g., TensorFlow / PyTorch, Librosa, NumPy)*
 
-## Data preparation
-1. Place audio files (.wav or .mp3) into the appropriate folders under `data/raw/`, organized by genre.
-2. Each genre should have at least 100 audio samples for good training.
-
-**Note:** For automatic downloading and organizing of audio samples you can use the `download_data` class from `scripts/download_data.py`. This class helps you import and organize your audio samples automatically.
-
-## Running
-
-### Training a single model
-```bash
-python scripts/train_model.py
-```
-
-### Comparing multiple models
-```bash
-python scripts/compare_models.py
-```
-This script compares 4 different models and generates a results table at `results/model_comparison.csv`.
-
-### Predicting the genre of a new audio file
-```bash
-python scripts/predict.py path/to/audio_file.wav
-```
-
-### Evaluating a model
-```bash
-python scripts/evaluate.py
-```
-
-## Project structure
-- `data/raw/` - Raw audio files organized by genre
-- `data/processed/` - Processed spectrograms and features
-- `models/` - Saved models and encoders
-- `src/` - Source code (feature extraction, models, training, prediction)
-- `scripts/` - Scripts for running tasks
-- `results/` - Results and plots
-
-## Key components
-- **Feature extraction:** Mel-spectrograms from audio files
-- **Models:** MLP, simple CNN, advanced CNN, ResNet
-- **Preprocessing:** Normalization and reshaping of data
-- **Training:** Early stopping and learning rate scheduling
-- **Evaluation:** Confusion matrix, classification report and model comparisons
-
-## Requirements
-- Python 3.8+
-- TensorFlow, librosa, scikit-learn, matplotlib, seaborn, pandas
+## Running the Project
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/CelIsDividing/Music-genre-recognition/
+   ```
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Run the classification script on a sample audio file.
